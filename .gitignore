@@ -1,0 +1,25 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Node / React Native / Expo
+node_modules/
+.expo/
+dist/
+build/
+
+# IDE & OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Database & Environment
+*.db
+*.sqlite
+*.sqlite3
+.env
+.env.local
