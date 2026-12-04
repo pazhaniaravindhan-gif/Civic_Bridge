@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Central circular glow badge -->
+    <path
+        android:pathData="M54,26 A28,28 0 1 0 54,82 A28,28 0 1 0 54,26 Z"
+        android:fillColor="#1AFFFFFF" />
+        
+    <!-- Innovation Spark / Sun Rays (Saffron & Amber) -->
+    <!-- Top Ray -->
+    <path
+        android:pathData="M54,22 L54,28"
+        android:strokeWidth="3.5"
+        android:strokeColor="#FFB300"
+        android:strokeLineCap="round" />
+    <!-- Top Left Ray -->
+    <path
+        android:pathData="M34,32 L39,37"
+        android:strokeWidth="3.5"
+        android:strokeColor="#FFB300"
+        android:strokeLineCap="round" />
+    <!-- Top Right Ray -->
+    <path
+        android:pathData="M74,32 L69,37"
+        android:strokeWidth="3.5"
+        android:strokeColor="#FFB300"
+        android:strokeLineCap="round" />
+    <!-- Left Ray -->
+    <path
+        android:pathData="M24,52 L30,52"
+        android:strokeWidth="3.5"
+        android:strokeColor="#FF9800"
+        android:strokeLineCap="round" />
+    <!-- Right Ray -->
+    <path
+        android:pathData="M78,52 L84,52"
+        android:strokeWidth="3.5"
+        android:strokeColor="#FF9800"
+        android:strokeLineCap="round" />
+
+    <!-- Lightbulb Silhouette (Innovation & Grassroots Solution) -->
+    <path
+        android:pathData="M54,30 C44,30 36,38 36,48 C36,54.5 39.5,60 45,63.5 L45,69 C45,70.5 46.5,72 48,72 L60,72 C61.5,72 63,70.5 63,69 L63,63.5 C68.5,60 72,54.5 72,48 C72,38 64,30 54,30 Z"
+        android:fillColor="#FFFFFF" />
+
+    <!-- Filament / Connected Nodes Motif (Society + University + Government) inside Bulb -->
+    <path
+        android:pathData="M48,46 L54,40 L60,46 M54,40 L54,58"
+        android:strokeWidth="2.8"
+        android:strokeColor="#004D40"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+        
+    <!-- Filament nodes -->
+    <path
+        android:pathData="M48,46 A2.5,2.5 0 1 1 48,45.9 Z M54,40 A2.5,2.5 0 1 1 54,39.9 Z M60,46 A2.5,2.5 0 1 1 60,45.9 Z M54,58 A2.5,2.5 0 1 1 54,57.9 Z"
+        android:fillColor="#FF6F00" />
+
+    <!-- Base Connector Rings -->
+    <path
+        android:pathData="M47,75 L61,75"
+        android:strokeWidth="3"
+        android:strokeColor="#FFE082"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M50,79 L58,79"
+        android:strokeWidth="2.5"
+        android:strokeColor="#FFB300"
+        android:strokeLineCap="round" />
+</vector>

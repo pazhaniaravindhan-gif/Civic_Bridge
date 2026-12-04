@@ -1,0 +1,8 @@
+{
+  "name": "Civic Bridge",
+  "description": "Societal Innovation & Problem-Solving Platform connecting citizens, universities, and government to solve grassroots challenges.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
